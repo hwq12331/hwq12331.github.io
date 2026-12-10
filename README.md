@@ -7,7 +7,7 @@ An editorial-style personal website combining Hussain's professional background,
 
 ## What's included
 
-- A personal introduction and professional portrait.
+- A personal introduction.
 - KFUPM MIS education, graduation date, languages and selected coursework.
 - Al Manaseeb Contracting Company experience, with AMC Project Hub presented as company work.
 - Featured Stock Rating System and Sallehni projects, plus four additional projects.
@@ -46,7 +46,7 @@ npm run preview
 | Blog frontmatter schema | `src/content.config.ts` |
 | Visual design and responsive styles | `src/styles/global.css` |
 | Theme, menu, search and copy interactions | `src/scripts/site.ts` |
-| Portrait and project screenshots | `public/images/` |
+| Project screenshots and social-preview card | `public/images/` |
 | Downloadable CV | `public/resume/Hussain_Alqassab_CV.pdf` |
 
 To add a post, create a Markdown file in `src/content/journal/`:

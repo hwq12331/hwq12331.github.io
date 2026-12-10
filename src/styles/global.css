@@ -107,7 +107,9 @@ em { font-family: var(--serif); font-weight: 500; }
 .portrait-grid { position: absolute; inset: 30px -8px 50px 5px; background-image: linear-gradient(var(--border) 1px, transparent 1px), linear-gradient(90deg, var(--border) 1px, transparent 1px); background-size: 33px 33px; mask-image: radial-gradient(ellipse, #000 37%, transparent 73%); opacity: .65; }
 .portrait-orbit { position: absolute; width: 395px; height: 395px; max-width: 95%; top: 78px; left: 50%; transform: translateX(-50%); border-radius: 50%; border: 1px solid var(--border); box-shadow: 0 0 0 27px color-mix(in srgb, var(--panel-soft) 50%, transparent); }
 .portrait-frame { position: absolute; width: 325px; top: 31px; left: 50%; transform: translateX(-50%) rotate(-4deg); border: 11px solid var(--panel); background: var(--panel); border-radius: 8px; box-shadow: var(--shadow); }
-.portrait-frame > img { width: 100%; aspect-ratio: 495 / 640; object-fit: cover; border-radius: 3px; }
+.portrait-mark { display: grid; place-items: center; width: 100%; aspect-ratio: 495 / 640; border-radius: 3px; background: var(--deep); color: var(--lime); container-type: inline-size; }
+.portrait-mark .monogram { font-size: 112px; font-size: 40cqi; }
+.portrait-mark .monogram > span, .author-mark .monogram > span { color: inherit; }
 .portrait-caption { display: flex; flex-direction: column; gap: 3px; padding: 14px 4px 4px; }
 .portrait-caption > span:first-child { font-size: 8px; font-weight: 800; letter-spacing: .15em; }
 .portrait-caption > span:last-child { font-family: var(--serif); font-size: 15px; font-style: italic; color: var(--ink-soft); }
@@ -328,7 +330,9 @@ em { font-family: var(--serif); font-weight: 500; }
 .article-header h1 { font-size: clamp(38px, 4.6vw, 61px); letter-spacing: -.045em; line-height: 1.13; margin-top: 21px; }
 .article-deck { font-size: 17px; line-height: 1.8; margin: 22px 0 29px; max-width: 720px; }
 .article-byline { display: flex; align-items: center; gap: 11px; }
-.article-byline > img { width: 42px; height: 42px; border-radius: 50%; object-fit: cover; object-position: center 31%; }
+.author-mark { display: grid; place-items: center; flex-shrink: 0; border-radius: 50%; background: var(--deep); color: var(--lime); font-family: var(--font); }
+.article-byline > .author-mark { width: 42px; height: 42px; }
+.article-byline .monogram { font-size: 16px; }
 .article-byline > div { display: flex; flex-direction: column; gap: 2px; font-size: 10px; }
 .article-byline > div > span { font-size: 8px; color: var(--ink-soft); }
 .article-byline > div > span > span { margin: 0 4px; }
@@ -383,7 +387,8 @@ em { font-family: var(--serif); font-weight: 500; }
 .article-prose blockquote { margin: 27px 0; padding: 15px 25px; border-left: 3px solid var(--accent); background: var(--panel-soft); font-style: italic; }
 [data-theme='dark'] .astro-code, [data-theme='dark'] .astro-code span { color: var(--shiki-dark) !important; background-color: var(--shiki-dark-bg) !important; }
 .article-author { display: flex; gap: 20px; border-block: 1px solid var(--border); padding-block: 28px; margin-top: 45px; font-family: var(--font); }
-.article-author > img { width: 66px; height: 66px; border-radius: 50%; object-fit: cover; object-position: center 32%; flex-shrink: 0; }
+.article-author > .author-mark { width: 66px; height: 66px; }
+.article-author .monogram { font-size: 25px; }
 .article-author h2 { font-size: 17px; margin: 4px 0 6px; }
 .article-author p { font-size: 11px; line-height: 1.9; margin: 0 0 8px; }
 .article-author .small-label { font-size: 7px; }
@@ -782,7 +787,8 @@ em { font-family: var(--serif); font-weight: 500; }
   .article-prose th, .article-prose td { padding: 10px 9px; }
   .article-prose pre { padding: 17px; font-size: 10px; }
   .article-author { gap: 15px; padding-block: 22px; }
-  .article-author > img { height: 53px; width: 53px; }
+  .article-author > .author-mark { height: 53px; width: 53px; }
+  .article-author .monogram { font-size: 20px; }
   .article-author h2 { font-size: 15px; margin-top: 3px; }
   .article-author p { font-size: 10px; }
   .article-related { margin-block: 55px 67px; }
